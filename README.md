@@ -23,6 +23,14 @@ Currently deepening expertise in cloud security, compliance frameworks, and larg
 
 ## Experience
 
+**Cloud & DevOps Engineer - Carivix AI** &nbsp;*(January 2026 — October 2026)*
+
+- Built GitHub Actions and Docker CI/CD pipelines, cutting deployment time by 45% and removing manual deployment errors.
+- Deployed ML and full-stack NLP applications on Google Cloud Platform (GCP), improving availability, scalability, and release consistency.
+- Implemented Prometheus and Grafana monitoring and alerting, reducing MTTR for critical incidents by 50%.
+- Designed CI/CD pipelines and cloud architecture across multiple projects, improving deployment reliability and maintainability.
+
+
 **Site Reliability Engineering Intern — mthree** &nbsp;*(March 2025 – September 2025)*
 
 - Completed 40+ hours of structured hands-on training in system administration and CI/CD workflows
